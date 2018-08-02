@@ -34,15 +34,13 @@ Généralement le port c'est 8080 sauf si vous aviez modifié au paravant (voir 
 
 Étape 8: Aller sur kore et cliquer sur les 3 petits points ensuite sur <envoyé du texte au centre multimédia>
 
-![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135320.png )
+![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135534.png  )
 
 Étape 9:Collé le lien que vous avez Copié sur votre smartphone l'url de l'hébergeur du captcha résolu
 
-![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135320.png )
+![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135550.png )
 
 Coché la case terminer après l'envoie et c'est fini vous avez l'URL de votre film dans kodi 
-
-![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135550.png )
 
 ![](https://github.com/Ovni-crea/addons/raw/master/autre/image/Autre/Screenshot_20180802-135601.png )
 
